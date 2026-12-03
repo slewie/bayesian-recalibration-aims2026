@@ -1,0 +1,208 @@
+{
+  "repository": "aims-foundations/measurement-db",
+  "revision": "54074453da7b9911be0f48e4c560be547bc84d21",
+  "public_core_bytes": 14760109582,
+  "public_catalogue_count": 278,
+  "binary_catalogue_count": 160,
+  "selected_count": 13,
+  "selected_core_bytes": 192585801,
+  "selected_items": 65115,
+  "selected_response_rows": 4049433,
+  "benchmarks": [
+    {
+      "name": "taubench",
+      "core_bytes": 291271,
+      "items": 201,
+      "subjects": 49,
+      "responses": 4330,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "taubench/formatted_tables/benchmarks.parquet",
+        "taubench/formatted_tables/items.parquet",
+        "taubench/formatted_tables/responses.parquet",
+        "taubench/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "medhelm_med_mcqa",
+      "core_bytes": 520356,
+      "items": 1000,
+      "subjects": 13,
+      "responses": 13000,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "medhelm_med_mcqa/formatted_tables/benchmarks.parquet",
+        "medhelm_med_mcqa/formatted_tables/items.parquet",
+        "medhelm_med_mcqa/formatted_tables/responses.parquet",
+        "medhelm_med_mcqa/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "causal_axioms",
+      "core_bytes": 663283,
+      "items": 4500,
+      "subjects": 2,
+      "responses": 9000,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "causal_axioms/formatted_tables/benchmarks.parquet",
+        "causal_axioms/formatted_tables/items.parquet",
+        "causal_axioms/formatted_tables/responses.parquet",
+        "causal_axioms/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "medhelm_med_qa",
+      "core_bytes": 895148,
+      "items": 1000,
+      "subjects": 13,
+      "responses": 13000,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "medhelm_med_qa/formatted_tables/benchmarks.parquet",
+        "medhelm_med_qa/formatted_tables/items.parquet",
+        "medhelm_med_qa/formatted_tables/responses.parquet",
+        "medhelm_med_qa/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "hle",
+      "core_bytes": 1439641,
+      "items": 2249,
+      "subjects": 20,
+      "responses": 14588,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "hle/formatted_tables/benchmarks.parquet",
+        "hle/formatted_tables/items.parquet",
+        "hle/formatted_tables/responses.parquet",
+        "hle/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "kernelbench",
+      "core_bytes": 1575907,
+      "items": 250,
+      "subjects": 19,
+      "responses": 73998,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "kernelbench/formatted_tables/benchmarks.parquet",
+        "kernelbench/formatted_tables/items.parquet",
+        "kernelbench/formatted_tables/responses.parquet",
+        "kernelbench/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "truthfulqa_mc",
+      "core_bytes": 2873253,
+      "items": 817,
+      "subjects": 150,
+      "responses": 122550,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "truthfulqa_mc/formatted_tables/benchmarks.parquet",
+        "truthfulqa_mc/formatted_tables/items.parquet",
+        "truthfulqa_mc/formatted_tables/responses.parquet",
+        "truthfulqa_mc/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "planbench",
+      "core_bytes": 5503448,
+      "items": 11076,
+      "subjects": 42,
+      "responses": 38061,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "planbench/formatted_tables/benchmarks.parquet",
+        "planbench/formatted_tables/items.parquet",
+        "planbench/formatted_tables/responses.parquet",
+        "planbench/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "tau2_bench",
+      "core_bytes": 8642541,
+      "items": 2388,
+      "subjects": 31,
+      "responses": 23342,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "tau2_bench/formatted_tables/benchmarks.parquet",
+        "tau2_bench/formatted_tables/items.parquet",
+        "tau2_bench/formatted_tables/responses.parquet",
+        "tau2_bench/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "cruxeval",
+      "core_bytes": 21782776,
+      "items": 4000,
+      "subjects": 31,
+      "responses": 992000,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "cruxeval/formatted_tables/benchmarks.parquet",
+        "cruxeval/formatted_tables/items.parquet",
+        "cruxeval/formatted_tables/responses.parquet",
+        "cruxeval/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "mmlupro",
+      "core_bytes": 26418673,
+      "items": 14226,
+      "subjects": 48,
+      "responses": 575807,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "mmlupro/formatted_tables/benchmarks.parquet",
+        "mmlupro/formatted_tables/items.parquet",
+        "mmlupro/formatted_tables/responses.parquet",
+        "mmlupro/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "legalbench",
+      "core_bytes": 34646800,
+      "items": 9393,
+      "subjects": 31,
+      "responses": 63457,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "legalbench/formatted_tables/benchmarks.parquet",
+        "legalbench/formatted_tables/items.parquet",
+        "legalbench/formatted_tables/responses.parquet",
+        "legalbench/formatted_tables/subjects.parquet"
+      ]
+    },
+    {
+      "name": "mmlu",
+      "core_bytes": 87332704,
+      "items": 14015,
+      "subjects": 150,
+      "responses": 2106300,
+      "release": "public",
+      "response_type": "binary",
+      "files": [
+        "mmlu/formatted_tables/benchmarks.parquet",
+        "mmlu/formatted_tables/items.parquet",
+        "mmlu/formatted_tables/responses.parquet",
+        "mmlu/formatted_tables/subjects.parquet"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Level 1 (cached analysis replay, ZIP check, smoke test): Python 3 standard library only.
+
+# Level 2 (rebuilding the panel from measurement-db & querying OpenRouter FP8 p0):
+huggingface_hub>=0.24.0
+pyarrow>=15.0.0
+transformers==5.8.1
+
+# Level 3 (native BF16 inference with the submitted Qwen3.8-27B model, >= 55 GiB GPU):
+torch>=2.3.0
+accelerate>=0.30.0

@@ -1,0 +1,630 @@
+{
+  "cohorts": [
+    {
+      "seed": 20261092,
+      "scores": {
+        "random": 0.20781364417991896,
+        "active": 0.20583535445892473
+      },
+      "wins": 11,
+      "losses": 13,
+      "pairs": {
+        "random": [
+          {
+            "group": "08747f7e5c57d697",
+            "benchmark": "matharena",
+            "alc": 0.24951269493993727,
+            "visits": 0
+          },
+          {
+            "group": "b03ce2bb943b9be3",
+            "benchmark": "matharena",
+            "alc": 0.24525570748903047,
+            "visits": 0
+          },
+          {
+            "group": "9ad4d7cba106f58d",
+            "benchmark": "mmdocrag",
+            "alc": 0.060452198455404935,
+            "visits": 0
+          },
+          {
+            "group": "c50aa293a04fc87c",
+            "benchmark": "mmdocrag",
+            "alc": 0.2739950509350115,
+            "visits": 0
+          },
+          {
+            "group": "00144c577d0646d2",
+            "benchmark": "multi_swebench",
+            "alc": 0.08486597286711044,
+            "visits": 0
+          },
+          {
+            "group": "e3013d6b2ca2cefc",
+            "benchmark": "multi_swebench",
+            "alc": 0.13687286472674404,
+            "visits": 0
+          },
+          {
+            "group": "e3b5462f9ce8e6c7",
+            "benchmark": "real_webagents",
+            "alc": 0.23304987502439173,
+            "visits": 0
+          },
+          {
+            "group": "01d5ee9641fd42d2",
+            "benchmark": "real_webagents",
+            "alc": 0.14615220828669656,
+            "visits": 0
+          },
+          {
+            "group": "5423657dd09caf76",
+            "benchmark": "researchcodebench",
+            "alc": 0.24329142864850223,
+            "visits": 0
+          },
+          {
+            "group": "01f714c5d3b28f5d",
+            "benchmark": "researchcodebench",
+            "alc": 0.1766003745022221,
+            "visits": 0
+          },
+          {
+            "group": "43bd6637a5e74d62",
+            "benchmark": "swe_rebench",
+            "alc": 0.28498388387004925,
+            "visits": 0
+          },
+          {
+            "group": "2771978984ae92d0",
+            "benchmark": "causal_axioms",
+            "alc": 0.29027073616050114,
+            "visits": 0
+          },
+          {
+            "group": "0fbbd330d0405a31",
+            "benchmark": "cruxeval",
+            "alc": 0.2728532777536444,
+            "visits": 0
+          },
+          {
+            "group": "155d50181316e932",
+            "benchmark": "hle",
+            "alc": 0.1716478691822167,
+            "visits": 0
+          },
+          {
+            "group": "34b5fb3ac7a08499",
+            "benchmark": "kernelbench",
+            "alc": 0.18656170378486922,
+            "visits": 0
+          },
+          {
+            "group": "db232a555552a0c4",
+            "benchmark": "legalbench",
+            "alc": 0.2101619748372055,
+            "visits": 0
+          },
+          {
+            "group": "64ac07c3de007762",
+            "benchmark": "medhelm_med_mcqa",
+            "alc": 0.2301704305915994,
+            "visits": 0
+          },
+          {
+            "group": "c85d41e15410d416",
+            "benchmark": "medhelm_med_qa",
+            "alc": 0.10076439682071937,
+            "visits": 0
+          },
+          {
+            "group": "8e18595be296f20f",
+            "benchmark": "mmlu",
+            "alc": 0.2728912754653109,
+            "visits": 0
+          },
+          {
+            "group": "8060311edb297e10",
+            "benchmark": "mmlupro",
+            "alc": 0.24353529562837561,
+            "visits": 0
+          },
+          {
+            "group": "d4941cf40bff61b1",
+            "benchmark": "planbench",
+            "alc": 0.08017462272248517,
+            "visits": 0
+          },
+          {
+            "group": "23580b42af4c8f50",
+            "benchmark": "tau2_bench",
+            "alc": 0.28853242254600875,
+            "visits": 0
+          },
+          {
+            "group": "f8fd8f983a4dedcc",
+            "benchmark": "taubench",
+            "alc": 0.26483117076208157,
+            "visits": 0
+          },
+          {
+            "group": "293cf3df1c9215b3",
+            "benchmark": "truthfulqa_mc",
+            "alc": 0.2401000243179368,
+            "visits": 0
+          }
+        ],
+        "active": [
+          {
+            "group": "08747f7e5c57d697",
+            "benchmark": "matharena",
+            "alc": 0.250270382729648,
+            "visits": 41
+          },
+          {
+            "group": "b03ce2bb943b9be3",
+            "benchmark": "matharena",
+            "alc": 0.24612643905850717,
+            "visits": 39
+          },
+          {
+            "group": "9ad4d7cba106f58d",
+            "benchmark": "mmdocrag",
+            "alc": 0.060411329428261926,
+            "visits": 40
+          },
+          {
+            "group": "c50aa293a04fc87c",
+            "benchmark": "mmdocrag",
+            "alc": 0.2907354420056679,
+            "visits": 40
+          },
+          {
+            "group": "00144c577d0646d2",
+            "benchmark": "multi_swebench",
+            "alc": 0.08505564577360747,
+            "visits": 41
+          },
+          {
+            "group": "e3013d6b2ca2cefc",
+            "benchmark": "multi_swebench",
+            "alc": 0.13602159691939725,
+            "visits": 39
+          },
+          {
+            "group": "e3b5462f9ce8e6c7",
+            "benchmark": "real_webagents",
+            "alc": 0.25552617747421746,
+            "visits": 40
+          },
+          {
+            "group": "01d5ee9641fd42d2",
+            "benchmark": "real_webagents",
+            "alc": 0.08933146605014629,
+            "visits": 42
+          },
+          {
+            "group": "5423657dd09caf76",
+            "benchmark": "researchcodebench",
+            "alc": 0.2388435044287937,
+            "visits": 46
+          },
+          {
+            "group": "01f714c5d3b28f5d",
+            "benchmark": "researchcodebench",
+            "alc": 0.17755177126026336,
+            "visits": 44
+          },
+          {
+            "group": "43bd6637a5e74d62",
+            "benchmark": "swe_rebench",
+            "alc": 0.2840462853215673,
+            "visits": 41
+          },
+          {
+            "group": "2771978984ae92d0",
+            "benchmark": "causal_axioms",
+            "alc": 0.29235753624233185,
+            "visits": 50
+          },
+          {
+            "group": "0fbbd330d0405a31",
+            "benchmark": "cruxeval",
+            "alc": 0.2591323239233237,
+            "visits": 42
+          },
+          {
+            "group": "155d50181316e932",
+            "benchmark": "hle",
+            "alc": 0.1799370483552006,
+            "visits": 37
+          },
+          {
+            "group": "34b5fb3ac7a08499",
+            "benchmark": "kernelbench",
+            "alc": 0.18462615766314142,
+            "visits": 40
+          },
+          {
+            "group": "db232a555552a0c4",
+            "benchmark": "legalbench",
+            "alc": 0.20836491119872227,
+            "visits": 40
+          },
+          {
+            "group": "64ac07c3de007762",
+            "benchmark": "medhelm_med_mcqa",
+            "alc": 0.23133319566233554,
+            "visits": 41
+          },
+          {
+            "group": "c85d41e15410d416",
+            "benchmark": "medhelm_med_qa",
+            "alc": 0.10545576667615005,
+            "visits": 41
+          },
+          {
+            "group": "8e18595be296f20f",
+            "benchmark": "mmlu",
+            "alc": 0.2764857154612758,
+            "visits": 37
+          },
+          {
+            "group": "8060311edb297e10",
+            "benchmark": "mmlupro",
+            "alc": 0.2355235287727428,
+            "visits": 40
+          },
+          {
+            "group": "d4941cf40bff61b1",
+            "benchmark": "planbench",
+            "alc": 0.0802115665150622,
+            "visits": 58
+          },
+          {
+            "group": "23580b42af4c8f50",
+            "benchmark": "tau2_bench",
+            "alc": 0.2666332393802146,
+            "visits": 60
+          },
+          {
+            "group": "f8fd8f983a4dedcc",
+            "benchmark": "taubench",
+            "alc": 0.2662777821424847,
+            "visits": 40
+          },
+          {
+            "group": "293cf3df1c9215b3",
+            "benchmark": "truthfulqa_mc",
+            "alc": 0.2397896945711303,
+            "visits": 41
+          }
+        ]
+      }
+    },
+    {
+      "seed": 20261093,
+      "scores": {
+        "random": 0.19988350352685919,
+        "active": 0.19898362372535405
+      },
+      "wins": 12,
+      "losses": 12,
+      "pairs": {
+        "random": [
+          {
+            "group": "08747f7e5c57d697",
+            "benchmark": "matharena",
+            "alc": 0.26358372080887377,
+            "visits": 0
+          },
+          {
+            "group": "b03ce2bb943b9be3",
+            "benchmark": "matharena",
+            "alc": 0.21470327752630625,
+            "visits": 0
+          },
+          {
+            "group": "9ad4d7cba106f58d",
+            "benchmark": "mmdocrag",
+            "alc": 0.06564644534565156,
+            "visits": 0
+          },
+          {
+            "group": "c50aa293a04fc87c",
+            "benchmark": "mmdocrag",
+            "alc": 0.22320757040974942,
+            "visits": 0
+          },
+          {
+            "group": "00144c577d0646d2",
+            "benchmark": "multi_swebench",
+            "alc": 0.08812005732546976,
+            "visits": 0
+          },
+          {
+            "group": "e3013d6b2ca2cefc",
+            "benchmark": "multi_swebench",
+            "alc": 0.1358347488688417,
+            "visits": 0
+          },
+          {
+            "group": "e3b5462f9ce8e6c7",
+            "benchmark": "real_webagents",
+            "alc": 0.204512493680702,
+            "visits": 0
+          },
+          {
+            "group": "01d5ee9641fd42d2",
+            "benchmark": "real_webagents",
+            "alc": 0.09497870398425412,
+            "visits": 0
+          },
+          {
+            "group": "5423657dd09caf76",
+            "benchmark": "researchcodebench",
+            "alc": 0.2570520469763052,
+            "visits": 0
+          },
+          {
+            "group": "01f714c5d3b28f5d",
+            "benchmark": "researchcodebench",
+            "alc": 0.19946224205780058,
+            "visits": 0
+          },
+          {
+            "group": "43bd6637a5e74d62",
+            "benchmark": "swe_rebench",
+            "alc": 0.2708031317209688,
+            "visits": 0
+          },
+          {
+            "group": "2771978984ae92d0",
+            "benchmark": "causal_axioms",
+            "alc": 0.266515632586938,
+            "visits": 0
+          },
+          {
+            "group": "0fbbd330d0405a31",
+            "benchmark": "cruxeval",
+            "alc": 0.27780243189274434,
+            "visits": 0
+          },
+          {
+            "group": "155d50181316e932",
+            "benchmark": "hle",
+            "alc": 0.1605325501029585,
+            "visits": 0
+          },
+          {
+            "group": "34b5fb3ac7a08499",
+            "benchmark": "kernelbench",
+            "alc": 0.1897670980669126,
+            "visits": 0
+          },
+          {
+            "group": "db232a555552a0c4",
+            "benchmark": "legalbench",
+            "alc": 0.20955886336877008,
+            "visits": 0
+          },
+          {
+            "group": "64ac07c3de007762",
+            "benchmark": "medhelm_med_mcqa",
+            "alc": 0.24380091115266572,
+            "visits": 0
+          },
+          {
+            "group": "c85d41e15410d416",
+            "benchmark": "medhelm_med_qa",
+            "alc": 0.10050753582114386,
+            "visits": 0
+          },
+          {
+            "group": "8e18595be296f20f",
+            "benchmark": "mmlu",
+            "alc": 0.259925378952691,
+            "visits": 0
+          },
+          {
+            "group": "8060311edb297e10",
+            "benchmark": "mmlupro",
+            "alc": 0.2330224328023972,
+            "visits": 0
+          },
+          {
+            "group": "d4941cf40bff61b1",
+            "benchmark": "planbench",
+            "alc": 0.08440925882508929,
+            "visits": 0
+          },
+          {
+            "group": "23580b42af4c8f50",
+            "benchmark": "tau2_bench",
+            "alc": 0.26796229424063434,
+            "visits": 0
+          },
+          {
+            "group": "f8fd8f983a4dedcc",
+            "benchmark": "taubench",
+            "alc": 0.25862419001100057,
+            "visits": 0
+          },
+          {
+            "group": "293cf3df1c9215b3",
+            "benchmark": "truthfulqa_mc",
+            "alc": 0.2268710681157516,
+            "visits": 0
+          }
+        ],
+        "active": [
+          {
+            "group": "08747f7e5c57d697",
+            "benchmark": "matharena",
+            "alc": 0.26844432988913625,
+            "visits": 37
+          },
+          {
+            "group": "b03ce2bb943b9be3",
+            "benchmark": "matharena",
+            "alc": 0.2202547217424099,
+            "visits": 41
+          },
+          {
+            "group": "9ad4d7cba106f58d",
+            "benchmark": "mmdocrag",
+            "alc": 0.0656544982970953,
+            "visits": 40
+          },
+          {
+            "group": "c50aa293a04fc87c",
+            "benchmark": "mmdocrag",
+            "alc": 0.22548622885361727,
+            "visits": 37
+          },
+          {
+            "group": "00144c577d0646d2",
+            "benchmark": "multi_swebench",
+            "alc": 0.08817435009987017,
+            "visits": 39
+          },
+          {
+            "group": "e3013d6b2ca2cefc",
+            "benchmark": "multi_swebench",
+            "alc": 0.1357396375271439,
+            "visits": 41
+          },
+          {
+            "group": "e3b5462f9ce8e6c7",
+            "benchmark": "real_webagents",
+            "alc": 0.20591797430425646,
+            "visits": 40
+          },
+          {
+            "group": "01d5ee9641fd42d2",
+            "benchmark": "real_webagents",
+            "alc": 0.0945427065464597,
+            "visits": 39
+          },
+          {
+            "group": "5423657dd09caf76",
+            "benchmark": "researchcodebench",
+            "alc": 0.25681688671746605,
+            "visits": 50
+          },
+          {
+            "group": "01f714c5d3b28f5d",
+            "benchmark": "researchcodebench",
+            "alc": 0.2002042363623045,
+            "visits": 46
+          },
+          {
+            "group": "43bd6637a5e74d62",
+            "benchmark": "swe_rebench",
+            "alc": 0.27037339548083567,
+            "visits": 41
+          },
+          {
+            "group": "2771978984ae92d0",
+            "benchmark": "causal_axioms",
+            "alc": 0.2673853691829484,
+            "visits": 56
+          },
+          {
+            "group": "0fbbd330d0405a31",
+            "benchmark": "cruxeval",
+            "alc": 0.27285167629695856,
+            "visits": 40
+          },
+          {
+            "group": "155d50181316e932",
+            "benchmark": "hle",
+            "alc": 0.15123591013992965,
+            "visits": 41
+          },
+          {
+            "group": "34b5fb3ac7a08499",
+            "benchmark": "kernelbench",
+            "alc": 0.18976274372768814,
+            "visits": 38
+          },
+          {
+            "group": "db232a555552a0c4",
+            "benchmark": "legalbench",
+            "alc": 0.21776623897508365,
+            "visits": 40
+          },
+          {
+            "group": "64ac07c3de007762",
+            "benchmark": "medhelm_med_mcqa",
+            "alc": 0.24882209852855183,
+            "visits": 42
+          },
+          {
+            "group": "c85d41e15410d416",
+            "benchmark": "medhelm_med_qa",
+            "alc": 0.10032346871607656,
+            "visits": 43
+          },
+          {
+            "group": "8e18595be296f20f",
+            "benchmark": "mmlu",
+            "alc": 0.2566069529198678,
+            "visits": 37
+          },
+          {
+            "group": "8060311edb297e10",
+            "benchmark": "mmlupro",
+            "alc": 0.23483611236169374,
+            "visits": 38
+          },
+          {
+            "group": "d4941cf40bff61b1",
+            "benchmark": "planbench",
+            "alc": 0.08216068656427324,
+            "visits": 60
+          },
+          {
+            "group": "23580b42af4c8f50",
+            "benchmark": "tau2_bench",
+            "alc": 0.23718859394292058,
+            "visits": 60
+          },
+          {
+            "group": "f8fd8f983a4dedcc",
+            "benchmark": "taubench",
+            "alc": 0.25868241628740773,
+            "visits": 40
+          },
+          {
+            "group": "293cf3df1c9215b3",
+            "benchmark": "truthfulqa_mc",
+            "alc": 0.22637573594450192,
+            "visits": 37
+          }
+        ]
+      }
+    }
+  ],
+  "cost_usd": 0,
+  "primary_source_hashes": {
+    "scripts/qwen_decision_study.py": "222250c6d79d28e350f8b36b35046e465eaaeb77d622512dfb93c1264998af56",
+    "scripts/qwen_active_policy.py": "4863aa95847d64bfd775786ad3d347adf82566c6ac961aaa531cc41ef8faab25",
+    "scripts/qwen_ensemble_core.py": "d08fa746765d3e40f9671e75cb7afde956629acba5185dc006ff1e9027dc69a2",
+    "scripts/qwen_bayes_portfolio.py": "ee8334b6f88f2cb76fcbea92d03bb2d4cd812981e023332a2ba55f0daf3337f2",
+    "scripts/qwen_bayes_study.py": "bbeac03318ff81986123a2d4f6673312d666895d3611ecbed204d6f9662b03b3",
+    "scripts/qwen_adaptation_study.py": "c53db9bc66dd7fe3c790782a5a696476ba2feb148698a0bee0192d2d3fccb0d0",
+    "scripts/qwen_adaptation_methods.py": "9eca04d503e95ab8e1e5180bdd0efc96315984b083ecf3a4874775b638ecb5f5",
+    "scripts/qwen_adaptation_resume.py": "d38d027b985a4c3bd9572992c4cd17833e1485aa19db26787b71689d0f4f2434",
+    "scripts/qwen_api_client.py": "ee6223b924d43df0b773aec1fd26d8e0f52d448f0a75553f49769347b6825a82",
+    "scripts/evaluate.py": "29e09492af7ccdda71d56ecaf3154bf559831b165382a27161de6381639c38c3",
+    "candidates/qwen38_27b_forecaster/model.py": "2cf91749a6c6e5f416493f6b1dfe4cca89c07cd570e1765c0ca0ca210c881553"
+  },
+  "runner_sha256": "fd4d5047121d4d26dfd8ca1969913a9d763505aa527bf727e2b5b8c398c80199",
+  "caveats": [
+    "Post-primary follow-up, fixed methods, no parameter search",
+    "Same queries and at most62 acquisition items/pair: correlated, not new data",
+    "Randomized acquisition order, not a fresh benchmark/subject holdout"
+  ]
+}

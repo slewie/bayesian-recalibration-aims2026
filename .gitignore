@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+runs/
+data/
+models/
+evidence/prepared.json
+verification/
+analysis/review_results.json
